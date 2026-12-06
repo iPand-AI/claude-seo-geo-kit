@@ -1,0 +1,11 @@
+.env
+*.json.key
+*credentials*.json
+*service-account*.json
+client_secret*.json
+reports/*
+!reports/.gitkeep
+content/*
+!content/.gitkeep
+.claude/settings.local.json
+__pycache__/

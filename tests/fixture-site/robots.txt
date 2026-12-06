@@ -1,0 +1,13 @@
+# Fixture robots.txt for the kit tests
+User-agent: GPTBot
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: *
+Disallow: /private/
+Allow: /private/public-note.html
+
+Sitemap: http://127.0.0.1:8765/sitemap.xml

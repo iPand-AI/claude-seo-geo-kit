@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 scripts/seo_scan.py *)",
+      "Bash(python3 scripts/ai_robots.py *)",
+      "Bash(python scripts/seo_scan.py *)",
+      "Bash(python scripts/ai_robots.py *)",
+      "Bash(py scripts/seo_scan.py *)",
+      "Bash(py scripts/ai_robots.py *)",
+      "Bash(uv run scripts/seo_scan.py *)",
+      "Bash(uv run scripts/ai_robots.py *)",
+      "WebSearch",
+      "WebFetch",
+      "mcp__google-analytics__*",
+      "mcp__search-console__list_properties",
+      "mcp__search-console__get_site_details",
+      "mcp__search-console__get_search_analytics",
+      "mcp__search-console__get_performance_overview",
+      "mcp__search-console__compare_search_periods",
+      "mcp__search-console__get_search_by_page_query",
+      "mcp__search-console__get_advanced_search_analytics",
+      "mcp__search-console__inspect_url_enhanced",
+      "mcp__search-console__batch_url_inspection",
+      "mcp__search-console__check_indexing_issues",
+      "mcp__search-console__get_sitemaps",
+      "mcp__search-console__list_sitemaps_enhanced",
+      "mcp__dataforseo__docs_index",
+      "mcp__dataforseo__docs_list_sections",
+      "mcp__dataforseo__docs_search"
+    ]
+  }
+}

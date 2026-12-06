@@ -1,0 +1,2 @@
+# Fixture Shop
+> A fictional shop used by the kit tests.
