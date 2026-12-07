@@ -34,7 +34,7 @@ You can also just ask: "audit my site", "can ChatGPT cite us?", "write an articl
 
 ## Install (5 minutes)
 
-1. Install [Claude Code](https://docs.claude.com/en/docs/claude-code/overview).
+1. Install [Claude Code](https://docs.claude.com/en/docs/claude-code/overview) or Up-to-date Claude Code (claude update)
 2. Check Python 3.9 or newer: `python3 --version` (Windows: `py --version`, or install it from [python.org](https://www.python.org/downloads/)).
 3. Get the kit:
    ```
